@@ -134,7 +134,7 @@
 
     <div class="invite-card">
         <h2>Invite Drivers 🤝</h2>
-        <p>Earn <strong>+100 MTC</strong> for every friend you invite— Friends hour is active, time is ticking!</p>
+        <p>Earn <strong>+50 MTC</strong> for every friend you invite!</p>
         
         <div class="link-box">
             <input type="text" id="ref-link" class="link-input" readonly value="Generating link...">
@@ -182,7 +182,7 @@
 
         const BACKEND_URL = "https://MoneyTrucks.pythonanywhere.com";
         const userId = tg.initDataUnsafe.user?.id || 12345;
-        const REFERRAL_REWARD_MTC = 100;
+        const REFERRAL_REWARD_MTC = 50;
 
         fetch(`${BACKEND_URL}/maintenance-status`, {
             method: "POST",
